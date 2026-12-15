@@ -1,1 +1,297 @@
-LyoqCiAqIENoaW5hU291cmNlIEFQSSDigJQgRXhwcmVzcyBiYWNrZW5kCiAqIFBvcnQ6IDMwMDEgKFZpdGUgZGV2IHNlcnZlciBwcm94aWVzIC9hcGkg4oaSIHRoaXMpCiAqCiAqIEFsbCByZXNwb25zZXMgZm9sbG93IHsgb2s6IGJvb2xlYW4sIGRhdGE/OiBhbnksIGVycm9yPzogc3RyaW5nIH0gZW52ZWxvcGUuCiAqLwppbXBvcnQgZXhwcmVzcyBmcm9tICdleHByZXNzJzsKaW1wb3J0IGNvcnMgZnJvbSAnY29ycyc7CmltcG9ydCBqd3QgZnJvbSAnanNvbndlYnRva2VuJzsKaW1wb3J0IHsgcmVhZCwgd3JpdGUsIGRiLCBnZXRBZG1pbiwgdXBkYXRlQWRtaW4gfSBmcm9tICcuL2RiLmpzJzsKCmNvbnN0IFBPUlQgPSBwYXJzZUludChwcm9jZXNzLmVudi5QT1JUIHx8ICczMDAxJywgMTApOwpjb25zdCBKV1RfU0VDUkVUID0gcHJvY2Vzcy5lbnYuSldUX1NFQ1JFVCB8fCAnY2hpbmFzb3VyY2UtZGV2LXNlY3JldC1jaGFuZ2UtaW4tcHJvZHVjdGlvbic7CmNvbnN0IFVQTE9BRF9ESVIgPSBwcm9jZXNzLmVudi5VUExPQURfRElSIHx8IHBhdGgucmVzb2x2ZSgncHVibGljJywgJ3VwbG9hZHMnKTsKCmNvbnN0IGFwcCA9IGV4cHJlc3MoKTsKCi8vIENPUlMg4oCUIGFsbG93IGxvY2FsaG9zdCAoZGV2KSArIHByb2R1Y3Rpb24gZG9tYWluCmNvbnN0IEFMTE9XRURfT1JJR0lOUyA9IFsKICAnaHR0cDovL2xvY2FsaG9zdDo1MTczJywgJ2h0dHA6Ly9sb2NhbGhvc3Q6NDE3MycsICdodHRwOi8vbG9jYWxob3N0OjMwMDEnLAogICdodHRwczovL2NoaW5hc291cmNlLmNjd3UuY2MnLAogIC9eaHR0cHM6XC9cLy4qXC5jaGluYXNvdXJjZS13ZWJzaXRlXC5wYWdlc1wuZGV2JC8sCl07CmFwcC51c2UoY29ycyh7CiAgb3JpZ2luKG9yaWdpbiwgY2IpIHsKICAgIGlmICghb3JpZ2luKSByZXR1cm4gY2IobnVsbCwgdHJ1ZSk7CiAgICBjb25zdCBvayA9IEFMTE9XRURfT1JJR0lOUy5zb21lKChvKSA9PiB0eXBlb2YgbyA9PT0gJ3N0cmluZycgPyBvID09PSBvcmlnaW4gOiBvLnRlc3Qob3JpZ2luKSk7CiAgICBjYihvayA/IG51bGwgOiBuZXcgRXJyb3IoYENPUlMgYmxvY2tlZDogJHtvcmlnaW59YCksIG9rKTsKICB9LAogIGNyZWRlbnRpYWxzOiB0cnVlLAp9KSk7CmFwcC51c2UoZXhwcmVzcy5qc29uKHsgbGltaXQ6ICcxMG1iJyB9KSk7CgovLyAtLS0tLS0tLSBTdGF0aWMgdXBsb2FkcyAtLS0tLS0tLQppbXBvcnQgcGF0aCBmcm9tICdub2RlOnBhdGgnOwppbXBvcnQgZnMgZnJvbSAnbm9kZTpmcyc7CmZzLm1rZGlyU3luYyhVUExPQURfRElSLCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KTsKYXBwLnVzZSgnL3VwbG9hZHMnLCBleHByZXNzLnN0YXRpYyhVUExPQURfRElSKSk7CgovLyBJbiBwcm9kdWN0aW9uIChSYWlsd2F5IGV0Yy4pLCBhbHNvIG1vdW50IGRhdGEvIHNvIGFkbWluIGNhbiByZWFkIGNvbnRlbnQKaWYgKHByb2Nlc3MuZW52Lk5PREVfRU5WICE9PSAnZGV2ZWxvcG1lbnQnKSB7CiAgYXBwLnVzZSgnL2RhdGEnLCBleHByZXNzLnN0YXRpYyhwYXRoLnJlc29sdmUoJ2RhdGEnKSkpOwp9CgovLyAtLS0tLS0tLSBJbWFnZSB1cGxvYWQgKGJhc2U2NCDihpIgZmlsZSkgLS0tLS0tLS0KLy8gTGlnaHR3ZWlnaHQgcGVyLUlQIHJhdGUgbGltaXQgKDMwIHVwbG9hZHMgLyBob3VyKSB0byBwcmV2ZW50IGRpc2sgZmlsbApjb25zdCB1cGxvYWRDb3VudHMgPSBuZXcgTWFwPHN0cmluZywgeyBjb3VudDogbnVtYmVyOyByZXNldEF0OiBudW1iZXIgfT4oKTsKZnVuY3Rpb24gcmF0ZUxpbWl0VXBsb2FkKGlwOiBzdHJpbmcpOiB7IG9rOiBib29sZWFuOyByZXRyeUFmdGVyPzogbnVtYmVyIH0gewogIGNvbnN0IG5vdyA9IERhdGUubm93KCk7CiAgY29uc3QgV0lORE9XID0gNjAgKiA2MCAqIDEwMDA7IC8vIDEgaG91cgogIGNvbnN0IE1BWCA9IDMwOwogIGxldCBlbnRyeSA9IHVwbG9hZENvdW50cy5nZXQoaXApOwogIGlmICghZW50cnkgfHwgZW50cnkucmVzZXRBdCA8IG5vdykgewogICAgZW50cnkgPSB7IGNvdW50OiAwLCByZXNldEF0OiBub3cgKyBXSU5ET1cgfTsKICAgIHVwbG9hZENvdW50cy5zZXQoaXAsIGVudHJ5KTsKICB9CiAgZW50cnkuY291bnQrKzsKICBpZiAoZW50cnkuY291bnQgPiBNQVgpIHsKICAgIHJldHVybiB7IG9rOiBmYWxzZSwgcmV0cnlBZnRlcjogTWF0aC5jZWlsKChlbnRyeS5yZXNldEF0IC0gbm93KSAvIDEwMDApIH07CiAgfQogIHJldHVybiB7IG9rOiB0cnVlIH07Cn0KCmFwcC5wb3N0KCcvYXBpL3VwbG9hZCcsIChyZXEsIHJlcykgPT4gewogIGNvbnN0IGlwID0gKHJlcS5pcCB8fCByZXEuc29ja2V0LnJlbW90ZUFkZHJlc3MgfHwgJ3Vua25vd24nKS50b1N0cmluZygpLnJlcGxhY2UoJzo6ZmZmZjonLCAnJyk7CiAgY29uc3QgbGltaXQgPSByYXRlTGltaXRVcGxvYWQoaXApOwogIGlmICghbGltaXQub2spIHsKICAgIHJlcy5zdGF0dXMoNDI5KS5qc29uKHsgb2s6IGZhbHNlLCBlcnJvcjogJ1VwbG9hZCByYXRlIGxpbWl0IGV4Y2VlZGVkICgzMC9ob3VyKS4gUGxlYXNlIHRyeSBsYXRlci4nLCByZXRyeUFmdGVyOiBsaW1pdC5yZXRyeUFmdGVyIH0pOwogICAgcmV0dXJuOwogIH0KICBjb25zdCB7IGZpbGUgfSA9IHJlcS5ib2R5IGFzIHsgZmlsZT86IHN0cmluZyB9OwogIGlmICghZmlsZSB8fCB0eXBlb2YgZmlsZSAhPT0gJ3N0cmluZycpIHsKICAgIHJlcy5zdGF0dXMoNDAwKS5qc29uKHsgb2s6IGZhbHNlLCBlcnJvcjogJ01pc3NpbmcgZmlsZScgfSk7IHJldHVybjsKICB9CiAgY29uc3QgbSA9IGZpbGUubWF0Y2goL15kYXRhOihpbWFnZVwvW2EtejAtOS4rLV0rKTtiYXNlNjQsKC4rKSQvaSk7CiAgaWYgKCFtKSB7IHJlcy5zdGF0dXMoNDAwKS5qc29uKHsgb2s6IGZhbHNlLCBlcnJvcjogJ0ludmFsaWQgZGF0YSBVUkknIH0pOyByZXR1cm47IH0KICBjb25zdCBtaW1lID0gbVsxXTsKICBjb25zdCBiYXNlNjQgPSBtWzJdOwogIGNvbnN0IGV4dCA9IG1pbWUuc3BsaXQoJy8nKVsxXS5yZXBsYWNlKCdqcGVnJywgJ2pwZycpOwogIGlmICghWydwbmcnLCAnanBnJywgJ2pwZWcnLCAnZ2lmJywgJ3dlYnAnXS5pbmNsdWRlcyhleHQpKSB7CiAgICByZXMuc3RhdHVzKDQwMCkuanNvbih7IG9rOiBmYWxzZSwgZXJyb3I6ICdVbnN1cHBvcnRlZCBpbWFnZSB0eXBlJyB9KTsgcmV0dXJuOwogIH0KICB0cnkgewogICAgY29uc3QgYnVmID0gQnVmZmVyLmZyb20oYmFzZTY0LCAnYmFzZTY0Jyk7CiAgICBpZiAoYnVmLmxlbmd0aCA+IDUgKiAxMDI0ICogMTAyNCkgewogICAgICByZXMuc3RhdHVzKDQxMykuanNvbih7IG9rOiBmYWxzZSwgZXJyb3I6ICdGaWxlIHRvbyBsYXJnZSAobWF4IDVNQiknIH0pOyByZXR1cm47CiAgICB9CiAgICBjb25zdCBmaWxlbmFtZSA9IGAke0RhdGUubm93KCl9LSR7TWF0aC5yYW5kb20oKS50b1N0cmluZygzNikuc2xpY2UoMiwgOCl9LiR7ZXh0fWA7CiAgICBjb25zdCBmaWxlcGF0aCA9IHBhdGguam9pbihVUExPQURfRElSLCBmaWxlbmFtZSk7CiAgICBmcy53cml0ZUZpbGVTeW5jKGZpbGVwYXRoLCBidWYpOwogICAgcmVzLmpzb24oeyBvazogdHJ1ZSwgdXJsOiBgL3VwbG9hZHMvJHtmaWxlbmFtZX1gIH0pOwogIH0gY2F0Y2ggKGU6IGFueSkgewogICAgcmVzLnN0YXR1cyg1MDApLmpzb24oeyBvazogZmFsc2UsIGVycm9yOiBlPy5tZXNzYWdlIHx8ICdVcGxvYWQgZmFpbGVkJyB9KTsKICB9Cn0pOwoKLy8gLS0tLS0tLS0gQXV0aCBtaWRkbGV3YXJlIC0tLS0tLS0tCmV4cG9ydCBmdW5jdGlvbiBhdXRoUmVxdWlyZWQocmVxOiBleHByZXNzLlJlcXVlc3QsIHJlczogZXhwcmVzcy5SZXNwb25zZSwgbmV4dDogZXhwcmVzcy5OZXh0RnVuY3Rpb24pIHsKICBjb25zdCBoZWFkZXIgPSByZXEuaGVhZGVycy5hdXRob3JpemF0aW9uIHx8ICcnOwogIGNvbnN0IHRva2VuID0gaGVhZGVyLnN0YXJ0c1dpdGgoJ0JlYXJlciAnKSA/IGhlYWRlci5zbGljZSg3KSA6ICcnOwogIGlmICghdG9rZW4pIHsgcmVzLnN0YXR1cyg0MDEpLmpzb24oeyBvazogZmFsc2UsIGVycm9yOiAnTWlzc2luZyB0b2tlbicgfSk7IHJldHVybjsgfQogIHRyeSB7CiAgICBjb25zdCBwYXlsb2FkID0gand0LnZlcmlmeSh0b2tlbiwgSldUX1NFQ1JFVCkgYXMgeyBzdWI6IHN0cmluZyB9OwogICAgKHJlcSBhcyBhbnkpLnVzZXIgPSBwYXlsb2FkLnN1YjsKICAgIG5leHQoKTsKICB9IGNhdGNoIHsKICAgIHJlcy5zdGF0dXMoNDAxKS5qc29uKHsgb2s6IGZhbHNlLCBlcnJvcjogJ0ludmFsaWQgdG9rZW4nIH0pOwogIH0KfQoKLy8gLS0tLS0tLS0gQm9vdCAtLS0tLS0tLQpyZWFkKCk7CmNvbnNvbGUubG9nKGBbYXBpXSBDaGluYVNvdXJjZSBiYWNrZW5kIG9uIGh0dHA6Ly9sb2NhbGhvc3Q6JHtQT1JUfSAoZGF0YTogJHtwcm9jZXNzLmN3ZCgpfS9kYXRhL2RiLmpzb24pYCk7CgovLyAtLS0tLS0tLSBBdXRoIC0tLS0tLS0tCmFwcC5wb3N0KCcvYXBpL2F1dGgvbG9naW4nLCAocmVxLCByZXMpID0+IHsKICBjb25zdCB7IHVzZXJuYW1lLCBwYXNzd29yZCB9ID0gcmVxLmJvZHkgfHwge307CiAgY29uc3QgYWRtaW4gPSBkYigpLmFkbWluOwogIGlmICh1c2VybmFtZSA9PT0gYWRtaW4udXNlcm5hbWUgJiYgcGFzc3dvcmQgPT09IGFkbWluLnBhc3N3b3JkSGFzaCkgewogICAgY29uc3QgdG9rZW4gPSBqd3Quc2lnbih7IHN1YjogdXNlcm5hbWUgfSwgSldUX1NFQ1JFVCwgeyBleHBpcmVzSW46ICc3ZCcgfSk7CiAgICByZXMuanNvbih7IG9rOiB0cnVlLCBkYXRhOiB7IHRva2VuLCB1c2VybmFtZSB9IH0pOwogIH0gZWxzZSB7CiAgICByZXMuc3RhdHVzKDQwMSkuanNvbih7IG9rOiBmYWxzZSwgZXJyb3I6ICfnlKjmiLflkI3miJblr4bnoIHkuI3mraPnoa4nIH0pOwogIH0KfSk7CgphcHAuZ2V0KCcvYXBpL2F1dGgvbWUnLCBhdXRoUmVxdWlyZWQsIChyZXEsIHJlcykgPT4gewogIHJlcy5qc29uKHsgb2s6IHRydWUsIGRhdGE6IHsgdXNlcm5hbWU6IChyZXEgYXMgYW55KS51c2VyIH0gfSk7Cn0pOwoKLy8gLS0tLS0tLS0gUGFzc3dvcmQgY2hhbmdlIC0tLS0tLS0tCmFwcC5wYXRjaCgnL2FwaS9hdXRoL3Bhc3N3b3JkJywgYXV0aFJlcXVpcmVkLCAocmVxLCByZXMpID0+IHsKICBjb25zdCB1c2VybmFtZSA9IChyZXEgYXMgYW55KS51c2VyIGFzIHN0cmluZzsKICBjb25zdCB7IG9sZFBhc3N3b3JkLCBuZXdQYXNzd29yZCB9ID0gcmVxLmJvZHkgfHwge307CiAgaWYgKCFvbGRQYXNzd29yZCB8fCAhbmV3UGFzc3dvcmQpIHsKICAgIHJlcy5zdGF0dXMoNDAwKS5qc29uKHsgb2s6IGZhbHNlLCBlcnJvcjogJ+aXp+WvhueggeWSjOaWsOWvhueggemDveS4jeiDveS4uuepuicgfSk7CiAgICByZXR1cm47CiAgfQogIGlmIChuZXdQYXNzd29yZC5sZW5ndGggPCA2KSB7CiAgICByZXMuc3RhdHVzKDQwMCkuanNvbih7IG9rOiBmYWxzZSwgZXJyb3I6ICfmlrDlr4bnoIHoh7PlsJEgNiDkvY0nIH0pOwogICAgcmV0dXJuOwogIH0KICBpZiAob2xkUGFzc3dvcmQgPT09IG5ld1Bhc3N3b3JkKSB7CiAgICByZXMuc3RhdHVzKDQwMCkuanNvbih7IG9rOiBmYWxzZSwgZXJyb3I6ICfmlrDlr4bnoIHkuI3og73kuI7ml6flr4bnoIHnm7jlkIwnIH0pOwogICAgcmV0dXJuOwogIH0KICBjb25zdCBhZG1pbiA9IGdldEFkbWluKHVzZXJuYW1lKTsKICBpZiAoIWFkbWluIHx8IGFkbWluLnBhc3N3b3JkICE9PSBvbGRQYXNzd29yZCkgewogICAgcmVzLnN0YXR1cyg0MDEpLmpzb24oeyBvazogZmFsc2UsIGVycm9yOiAn5pen5a+G56CB5LiN5q2j56GuJyB9KTsKICAgIHJldHVybjsKICB9CiAgdXBkYXRlQWRtaW4odXNlcm5hbWUsIHsgcGFzc3dvcmRIYXNoOiBuZXdQYXNzd29yZCB9KTsKICByZXMuanNvbih7IG9rOiB0cnVlIH0pOwp9KTsKCi8vIC0tLS0tLS0tIFNpdGUgQ29udGVudCAtLS0tLS0tLQphcHAuZ2V0KCcvYXBpL3NpdGUtY29udGVudCcsIChfcmVxLCByZXMpID0+IHsKICByZXMuanNvbih7IG9rOiB0cnVlLCBkYXRhOiBkYigpLnNpdGVDb250ZW50IH0pOwp9KTsKCmFwcC5wdXQoJy9hcGkvc2l0ZS1jb250ZW50JywgYXV0aFJlcXVpcmVkLCAocmVxLCByZXMpID0+IHsKICBkYigpLnNpdGVDb250ZW50ID0geyAuLi5kYigpLnNpdGVDb250ZW50LCAuLi5yZXEuYm9keSB9OwogIHdyaXRlKCk7CiAgcmVzLmpzb24oeyBvazogdHJ1ZSwgZGF0YTogZGIoKS5zaXRlQ29udGVudCB9KTsKfSk7CgovLyAtLS0tLS0tLSBSZXF1ZXN0cyAtLS0tLS0tLQphcHAuZ2V0KCcvYXBpL3JlcXVlc3RzJywgYXV0aFJlcXVpcmVkLCAoX3JlcSwgcmVzKSA9PiB7CiAgcmVzLmpzb24oeyBvazogdHJ1ZSwgZGF0YTogZGIoKS5yZXF1ZXN0cyB9KTsKfSk7CgphcHAucG9zdCgnL2FwaS9yZXF1ZXN0cycsIChyZXEsIHJlcykgPT4gewogIGNvbnN0IGl0ZW0gPSB7IGlkOiBgciR7RGF0ZS5ub3coKX1gLCBjcmVhdGVkQXQ6IG5ldyBEYXRlKCkudG9JU09TdHJpbmcoKSwgc3RhdHVzOiAnbmV3JywgLi4ucmVxLmJvZHkgfTsKICBkYigpLnJlcXVlc3RzLnVuc2hpZnQoaXRlbSk7CiAgd3JpdGUoKTsKICByZXMuc3RhdHVzKDIwMSkuanNvbih7IG9rOiB0cnVlLCBkYXRhOiBpdGVtIH0pOwp9KTsKCmFwcC5wYXRjaCgnL2FwaS9yZXF1ZXN0cy86aWQnLCBhdXRoUmVxdWlyZWQsIChyZXEsIHJlcykgPT4gewogIGNvbnN0IGlkeCA9IGRiKCkucmVxdWVzdHMuZmluZEluZGV4KChyKSA9PiByLmlkID09PSByZXEucGFyYW1zLmlkKTsKICBpZiAoaWR4IDwgMCkgcmV0dXJuIHJlcy5zdGF0dXMoNDA0KS5qc29uKHsgb2s6IGZhbHNlLCBlcnJvcjogJ05vdCBmb3VuZCcgfSk7CiAgZGIoKS5yZXF1ZXN0c1tpZHhdID0geyAuLi5kYigpLnJlcXVlc3RzW2lkeF0sIC4uLnJlcS5ib2R5IH07CiAgd3JpdGUoKTsKICByZXMuanNvbih7IG9rOiB0cnVlLCBkYXRhOiBkYigpLnJlcXVlc3RzW2lkeF0gfSk7Cn0pOwoKYXBwLmRlbGV0ZSgnL2FwaS9yZXF1ZXN0cy86aWQnLCBhdXRoUmVxdWlyZWQsIChyZXEsIHJlcykgPT4gewogIGNvbnN0IGlkeCA9IGRiKCkucmVxdWVzdHMuZmluZEluZGV4KChyKSA9PiByLmlkID09PSByZXEucGFyYW1zLmlkKTsKICBpZiAoaWR4IDwgMCkgcmV0dXJuIHJlcy5zdGF0dXMoNDA0KS5qc29uKHsgb2s6IGZhbHNlLCBlcnJvcjogJ05vdCBmb3VuZCcgfSk7CiAgZGIoKS5yZXF1ZXN0cy5zcGxpY2UoaWR4LCAxKTsKICB3cml0ZSgpOwogIHJlcy5qc29uKHsgb2s6IHRydWUgfSk7Cn0pOwoKLy8gLS0tLS0tLS0gQ29udGFjdHMgLS0tLS0tLS0KYXBwLmdldCgnL2FwaS9jb250YWN0cycsIGF1dGhSZXF1aXJlZCwgKF9yZXEsIHJlcykgPT4gewogIHJlcy5qc29uKHsgb2s6IHRydWUsIGRhdGE6IGRiKCkuY29udGFjdHMgfSk7Cn0pOwoKYXBwLnBvc3QoJy9hcGkvY29udGFjdHMnLCAocmVxLCByZXMpID0+IHsKICBjb25zdCBpdGVtID0geyBpZDogYGMke0RhdGUubm93KCl9YCwgY3JlYXRlZEF0OiBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCksIHJlYWQ6IGZhbHNlLCAuLi5yZXEuYm9keSB9OwogIGRiKCkuY29udGFjdHMudW5zaGlmdChpdGVtKTsKICB3cml0ZSgpOwogIHJlcy5zdGF0dXMoMjAxKS5qc29uKHsgb2s6IHRydWUsIGRhdGE6IGl0ZW0gfSk7Cn0pOwoKYXBwLnBhdGNoKCcvYXBpL2NvbnRhY3RzLzppZC9yZWFkJywgYXV0aFJlcXVpcmVkLCAocmVxLCByZXMpID0+IHsKICBjb25zdCBpdGVtID0gZGIoKS5jb250YWN0cy5maW5kKChjKSA9PiBjLmlkID09PSByZXEucGFyYW1zLmlkKTsKICBpZiAoIWl0ZW0pIHJldHVybiByZXMuc3RhdHVzKDQwNCkuanNvbih7IG9rOiBmYWxzZSwgZXJyb3I6ICdOb3QgZm91bmQnIH0pOwogIGl0ZW0ucmVhZCA9IHJlcS5ib2R5LnJlYWQgIT09IGZhbHNlOwogIHdyaXRlKCk7CiAgcmVzLmpzb24oeyBvazogdHJ1ZSwgZGF0YTogaXRlbSB9KTsKfSk7CgovLyAtLS0tLS0tLSBDdXN0b21lcnMgLS0tLS0tLS0KYXBwLmdldCgnL2FwaS9jdXN0b21lcnMnLCBhdXRoUmVxdWlyZWQsIChfcmVxLCByZXMpID0+IHsKICByZXMuanNvbih7IG9rOiB0cnVlLCBkYXRhOiBkYigpLmN1c3RvbWVycyB9KTsKfSk7CgphcHAucG9zdCgnL2FwaS9jdXN0b21lcnMnLCBhdXRoUmVxdWlyZWQsIChyZXEsIHJlcykgPT4gewogIGNvbnN0IGl0ZW0gPSB7IGlkOiBgY3Uke0RhdGUubm93KCl9YCwgY3JlYXRlZEF0OiBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCksIC4uLnJlcS5ib2R5IH07CiAgZGIoKS5jdXN0b21lcnMudW5zaGlmdChpdGVtKTsKICB3cml0ZSgpOwogIHJlcy5zdGF0dXMoMjAxKS5qc29uKHsgb2s6IHRydWUsIGRhdGE6IGl0ZW0gfSk7Cn0pOwoKYXBwLnBhdGNoKCcvYXBpL2N1c3RvbWVycy86aWQnLCBhdXRoUmVxdWlyZWQsIChyZXEsIHJlcykgPT4gewogIGNvbnN0IGlkeCA9IGRiKCkuY3VzdG9tZXJzLmZpbmRJbmRleCgoYykgPT4gYy5pZCA9PT0gcmVxLnBhcmFtcy5pZCk7CiAgaWYgKGlkeCA8IDApIHJldHVybiByZXMuc3RhdHVzKDQwNCkuanNvbih7IG9rOiBmYWxzZSwgZXJyb3I6ICdOb3QgZm91bmQnIH0pOwogIGRiKCkuY3VzdG9tZXJzW2lkeF0gPSB7IC4uLmRiKCkuY3VzdG9tZXJzW2lkeF0sIC4uLnJlcS5ib2R5IH07CiAgd3JpdGUoKTsKICByZXMuanNvbih7IG9rOiB0cnVlLCBkYXRhOiBkYigpLmN1c3RvbWVyc1tpZHhdIH0pOwp9KTsKCmFwcC5kZWxldGUoJy9hcGkvY3VzdG9tZXJzLzppZCcsIGF1dGhSZXF1aXJlZCwgKHJlcSwgcmVzKSA9PiB7CiAgY29uc3QgaWR4ID0gZGIoKS5jdXN0b21lcnMuZmluZEluZGV4KChjKSA9PiBjLmlkID09PSByZXEucGFyYW1zLmlkKTsKICBpZiAoaWR4IDwgMCkgcmV0dXJuIHJlcy5zdGF0dXMoNDA0KS5qc29uKHsgb2s6IGZhbHNlLCBlcnJvcjogJ05vdCBmb3VuZCcgfSk7CiAgZGIoKS5jdXN0b21lcnMuc3BsaWNlKGlkeCwgMSk7CiAgd3JpdGUoKTsKICByZXMuanNvbih7IG9rOiB0cnVlIH0pOwp9KTsKCi8vIC0tLS0tLS0tIFF1b3RhdGlvbnMgLS0tLS0tLS0KYXBwLmdldCgnL2FwaS9xdW90YXRpb25zJywgYXV0aFJlcXVpcmVkLCAoX3JlcSwgcmVzKSA9PiB7CiAgcmVzLmpzb24oeyBvazogdHJ1ZSwgZGF0YTogZGIoKS5xdW90YXRpb25zIH0pOwp9KTsKCmFwcC5wb3N0KCcvYXBpL3F1b3RhdGlvbnMnLCBhdXRoUmVxdWlyZWQsIChyZXEsIHJlcykgPT4gewogIGNvbnN0IGl0ZW0gPSB7IGlkOiBgcSR7RGF0ZS5ub3coKX1gLCBjcmVhdGVkQXQ6IG5ldyBEYXRlKCkudG9JU09TdHJpbmcoKSwgLi4ucmVxLmJvZHkgfTsKICBkYigpLnF1b3RhdGlvbnMudW5zaGlmdChpdGVtKTsKICB3cml0ZSgpOwogIHJlcy5zdGF0dXMoMjAxKS5qc29uKHsgb2s6IHRydWUsIGRhdGE6IGl0ZW0gfSk7Cn0pOwoKYXBwLnBhdGNoKCcvYXBpL3F1b3RhdGlvbnMvOmlkJywgYXV0aFJlcXVpcmVkLCAocmVxLCByZXMpID0+IHsKICBjb25zdCBpZHggPSBkYigpLnF1b3RhdGlvbnMuZmluZEluZGV4KChxKSA9PiBxLmlkID09PSByZXEucGFyYW1zLmlkKTsKICBpZiAoaWR4IDwgMCkgcmV0dXJuIHJlcy5zdGF0dXMoNDA0KS5qc29uKHsgb2s6IGZhbHNlLCBlcnJvcjogJ05vdCBmb3VuZCcgfSk7CiAgZGIoKS5xdW90YXRpb25zW2lkeF0gPSB7IC4uLmRiKCkucXVvdGF0aW9uc1tpZHhdLCAuLi5yZXEuYm9keSB9OwogIHdyaXRlKCk7CiAgcmVzLmpzb24oeyBvazogdHJ1ZSwgZGF0YTogZGIoKS5xdW90YXRpb25zW2lkeF0gfSk7Cn0pOwoKYXBwLmRlbGV0ZSgnL2FwaS9xdW90YXRpb25zLzppZCcsIGF1dGhSZXF1aXJlZCwgKHJlcSwgcmVzKSA9PiB7CiAgY29uc3QgaWR4ID0gZGIoKS5xdW90YXRpb25zLmZpbmRJbmRleCgocSkgPT4gcS5pZCA9PT0gcmVxLnBhcmFtcy5pZCk7CiAgaWYgKGlkeCA8IDApIHJldHVybiByZXMuc3RhdHVzKDQwNCkuanNvbih7IG9rOiBmYWxzZSwgZXJyb3I6ICdOb3QgZm91bmQnIH0pOwogIGRiKCkucXVvdGF0aW9ucy5zcGxpY2UoaWR4LCAxKTsKICB3cml0ZSgpOwogIHJlcy5qc29uKHsgb2s6IHRydWUgfSk7Cn0pOwoKLy8gLS0tLS0tLS0gRGFzaGJvYXJkIHN0YXRzIC0tLS0tLS0tCmFwcC5nZXQoJy9hcGkvc3RhdHMnLCBhdXRoUmVxdWlyZWQsIChfcmVxLCByZXMpID0+IHsKICBjb25zdCBkID0gZGIoKTsKICByZXMuanNvbih7CiAgICBvazogdHJ1ZSwKICAgIGRhdGE6IHsKICAgICAgdG90YWxSZXF1ZXN0czogZC5yZXF1ZXN0cy5sZW5ndGgsCiAgICAgIG5ld1JlcXVlc3RzOiBkLnJlcXVlc3RzLmZpbHRlcigocikgPT4gci5zdGF0dXMgPT09ICduZXcnKS5sZW5ndGgsCiAgICAgIHRvdGFsQ29udGFjdHM6IGQuY29udGFjdHMubGVuZ3RoLAogICAgICB1bnJlYWRDb250YWN0czogZC5jb250YWN0cy5maWx0ZXIoKGMpID0+IGMucmVhZCA9PT0gZmFsc2UpLmxlbmd0aCwKICAgICAgdG90YWxDdXN0b21lcnM6IGQuY3VzdG9tZXJzLmxlbmd0aCwKICAgICAgdG90YWxRdW90YXRpb25zOiBkLnF1b3RhdGlvbnMubGVuZ3RoLAogICAgfSwKICB9KTsKfSk7CgovLyAtLS0tLS0tLSBIZWFsdGggLS0tLS0tLS0KYXBwLmdldCgnL2FwaS9oZWFsdGgnLCAoX3JlcSwgcmVzKSA9PiB7CiAgcmVzLmpzb24oeyBvazogdHJ1ZSwgdXB0aW1lOiBwcm9jZXNzLnVwdGltZSgpIH0pOwp9KTsKCmFwcC5saXN0ZW4oUE9SVCwgKCkgPT4gewogIGNvbnNvbGUubG9nKGBbYXBpXSBMaXN0ZW5pbmcgb24gaHR0cDovL2xvY2FsaG9zdDoke1BPUlR9YCk7Cn0pOwo=
+/**
+ * ChinaSource API — Express backend
+ * Port: 3001 (Vite dev server proxies /api → this)
+ *
+ * All responses follow { ok: boolean, data?: any, error?: string } envelope.
+ */
+import express from 'express';
+import cors from 'cors';
+import jwt from 'jsonwebtoken';
+import { read, write, db, getAdmin, updateAdmin } from './db.js';
+
+const PORT = parseInt(process.env.PORT || '3001', 10);
+const JWT_SECRET = process.env.JWT_SECRET || 'chinasource-dev-secret-change-in-production';
+const UPLOAD_DIR = process.env.UPLOAD_DIR || path.resolve('public', 'uploads');
+
+const app = express();
+
+// CORS — open for development; restrict in production via ALLOWED_ORIGINS env
+const ALLOWED_ORIGINS_STR = process.env.ALLOWED_ORIGINS || '*';
+let corsOptions;
+if (ALLOWED_ORIGINS_STR === '*') {
+  corsOptions = { origin: true, credentials: true };
+} else {
+  const whitelist = ALLOWED_ORIGINS_STR.split(',').map((s) => s.trim()).filter(Boolean);
+  corsOptions = {
+    origin(origin, cb) {
+      if (!origin) return cb(null, true);
+      const ok = whitelist.includes(origin) || whitelist.some((p) => origin.match(p));
+      cb(ok ? null : new Error(`CORS blocked: ${origin}`), ok);
+    },
+    credentials: true,
+  };
+}
+app.use(cors(corsOptions));
+app.use(express.json({ limit: '10mb' }));
+
+// -------- Static uploads --------
+import path from 'node:path';
+import fs from 'node:fs';
+fs.mkdirSync(UPLOAD_DIR, { recursive: true });
+app.use('/uploads', express.static(UPLOAD_DIR));
+
+// In production (Railway etc.), also mount data/ so admin can read content
+if (process.env.NODE_ENV !== 'development') {
+  app.use('/data', express.static(path.resolve('data')));
+}
+
+// -------- Image upload (base64 → file) --------
+// Lightweight per-IP rate limit (30 uploads / hour) to prevent disk fill
+const uploadCounts = new Map<string, { count: number; resetAt: number }>();
+function rateLimitUpload(ip: string): { ok: boolean; retryAfter?: number } {
+  const now = Date.now();
+  const WINDOW = 60 * 60 * 1000; // 1 hour
+  const MAX = 30;
+  let entry = uploadCounts.get(ip);
+  if (!entry || entry.resetAt < now) {
+    entry = { count: 0, resetAt: now + WINDOW };
+    uploadCounts.set(ip, entry);
+  }
+  entry.count++;
+  if (entry.count > MAX) {
+    return { ok: false, retryAfter: Math.ceil((entry.resetAt - now) / 1000) };
+  }
+  return { ok: true };
+}
+
+app.post('/api/upload', (req, res) => {
+  const ip = (req.ip || req.socket.remoteAddress || 'unknown').toString().replace('::ffff:', '');
+  const limit = rateLimitUpload(ip);
+  if (!limit.ok) {
+    res.status(429).json({ ok: false, error: 'Upload rate limit exceeded (30/hour). Please try later.', retryAfter: limit.retryAfter });
+    return;
+  }
+  const { file } = req.body as { file?: string };
+  if (!file || typeof file !== 'string') {
+    res.status(400).json({ ok: false, error: 'Missing file' }); return;
+  }
+  const m = file.match(/^data:(image\/[a-z0-9.+-]+);base64,(.+)$/i);
+  if (!m) { res.status(400).json({ ok: false, error: 'Invalid data URI' }); return; }
+  const mime = m[1];
+  const base64 = m[2];
+  const ext = mime.split('/')[1].replace('jpeg', 'jpg');
+  if (!['png', 'jpg', 'jpeg', 'gif', 'webp'].includes(ext)) {
+    res.status(400).json({ ok: false, error: 'Unsupported image type' }); return;
+  }
+  try {
+    const buf = Buffer.from(base64, 'base64');
+    if (buf.length > 5 * 1024 * 1024) {
+      res.status(413).json({ ok: false, error: 'File too large (max 5MB)' }); return;
+    }
+    const filename = `${Date.now()}-${Math.random().toString(36).slice(2, 8)}.${ext}`;
+    const filepath = path.join(UPLOAD_DIR, filename);
+    fs.writeFileSync(filepath, buf);
+    res.json({ ok: true, url: `/uploads/${filename}` });
+  } catch (e: any) {
+    res.status(500).json({ ok: false, error: e?.message || 'Upload failed' });
+  }
+});
+
+// -------- Auth middleware --------
+export function authRequired(req: express.Request, res: express.Response, next: express.NextFunction) {
+  const header = req.headers.authorization || '';
+  const token = header.startsWith('Bearer ') ? header.slice(7) : '';
+  if (!token) { res.status(401).json({ ok: false, error: 'Missing token' }); return; }
+  try {
+    const payload = jwt.verify(token, JWT_SECRET) as { sub: string };
+    (req as any).user = payload.sub;
+    next();
+  } catch {
+    res.status(401).json({ ok: false, error: 'Invalid token' });
+  }
+}
+
+// -------- Boot --------
+read();
+console.log(`[api] ChinaSource backend on http://localhost:${PORT} (data: ${process.cwd()}/data/db.json)`);
+
+// -------- Auth --------
+app.post('/api/auth/login', (req, res) => {
+  const { username, password } = req.body || {};
+  const admin = db().admin;
+  if (username === admin.username && password === admin.passwordHash) {
+    const token = jwt.sign({ sub: username }, JWT_SECRET, { expiresIn: '7d' });
+    res.json({ ok: true, data: { token, username } });
+  } else {
+    res.status(401).json({ ok: false, error: '用户名或密码不正确' });
+  }
+});
+
+app.get('/api/auth/me', authRequired, (req, res) => {
+  res.json({ ok: true, data: { username: (req as any).user } });
+});
+
+// -------- Password change --------
+app.patch('/api/auth/password', authRequired, (req, res) => {
+  const username = (req as any).user as string;
+  const { oldPassword, newPassword } = req.body || {};
+  if (!oldPassword || !newPassword) {
+    res.status(400).json({ ok: false, error: '旧密码和新密码都不能为空' });
+    return;
+  }
+  if (newPassword.length < 6) {
+    res.status(400).json({ ok: false, error: '新密码至少 6 位' });
+    return;
+  }
+  if (oldPassword === newPassword) {
+    res.status(400).json({ ok: false, error: '新密码不能与旧密码相同' });
+    return;
+  }
+  const admin = getAdmin(username);
+  if (!admin || admin.password !== oldPassword) {
+    res.status(401).json({ ok: false, error: '旧密码不正确' });
+    return;
+  }
+  updateAdmin(username, { passwordHash: newPassword });
+  res.json({ ok: true });
+});
+
+// -------- Site Content --------
+app.get('/api/site-content', (_req, res) => {
+  res.json({ ok: true, data: db().siteContent });
+});
+
+app.put('/api/site-content', authRequired, (req, res) => {
+  db().siteContent = { ...db().siteContent, ...req.body };
+  write();
+  res.json({ ok: true, data: db().siteContent });
+});
+
+// -------- Requests --------
+app.get('/api/requests', authRequired, (_req, res) => {
+  res.json({ ok: true, data: db().requests });
+});
+
+app.post('/api/requests', (req, res) => {
+  const item = { id: `r${Date.now()}`, createdAt: new Date().toISOString(), status: 'new', ...req.body };
+  db().requests.unshift(item);
+  write();
+  res.status(201).json({ ok: true, data: item });
+});
+
+app.patch('/api/requests/:id', authRequired, (req, res) => {
+  const idx = db().requests.findIndex((r) => r.id === req.params.id);
+  if (idx < 0) return res.status(404).json({ ok: false, error: 'Not found' });
+  db().requests[idx] = { ...db().requests[idx], ...req.body };
+  write();
+  res.json({ ok: true, data: db().requests[idx] });
+});
+
+app.delete('/api/requests/:id', authRequired, (req, res) => {
+  const idx = db().requests.findIndex((r) => r.id === req.params.id);
+  if (idx < 0) return res.status(404).json({ ok: false, error: 'Not found' });
+  db().requests.splice(idx, 1);
+  write();
+  res.json({ ok: true });
+});
+
+// -------- Contacts --------
+app.get('/api/contacts', authRequired, (_req, res) => {
+  res.json({ ok: true, data: db().contacts });
+});
+
+app.post('/api/contacts', (req, res) => {
+  const item = { id: `c${Date.now()}`, createdAt: new Date().toISOString(), read: false, ...req.body };
+  db().contacts.unshift(item);
+  write();
+  res.status(201).json({ ok: true, data: item });
+});
+
+app.patch('/api/contacts/:id/read', authRequired, (req, res) => {
+  const item = db().contacts.find((c) => c.id === req.params.id);
+  if (!item) return res.status(404).json({ ok: false, error: 'Not found' });
+  item.read = req.body.read !== false;
+  write();
+  res.json({ ok: true, data: item });
+});
+
+// -------- Customers --------
+app.get('/api/customers', authRequired, (_req, res) => {
+  res.json({ ok: true, data: db().customers });
+});
+
+app.post('/api/customers', authRequired, (req, res) => {
+  const item = { id: `cu${Date.now()}`, createdAt: new Date().toISOString(), ...req.body };
+  db().customers.unshift(item);
+  write();
+  res.status(201).json({ ok: true, data: item });
+});
+
+app.patch('/api/customers/:id', authRequired, (req, res) => {
+  const idx = db().customers.findIndex((c) => c.id === req.params.id);
+  if (idx < 0) return res.status(404).json({ ok: false, error: 'Not found' });
+  db().customers[idx] = { ...db().customers[idx], ...req.body };
+  write();
+  res.json({ ok: true, data: db().customers[idx] });
+});
+
+app.delete('/api/customers/:id', authRequired, (req, res) => {
+  const idx = db().customers.findIndex((c) => c.id === req.params.id);
+  if (idx < 0) return res.status(404).json({ ok: false, error: 'Not found' });
+  db().customers.splice(idx, 1);
+  write();
+  res.json({ ok: true });
+});
+
+// -------- Quotations --------
+app.get('/api/quotations', authRequired, (_req, res) => {
+  res.json({ ok: true, data: db().quotations });
+});
+
+app.post('/api/quotations', authRequired, (req, res) => {
+  const item = { id: `q${Date.now()}`, createdAt: new Date().toISOString(), ...req.body };
+  db().quotations.unshift(item);
+  write();
+  res.status(201).json({ ok: true, data: item });
+});
+
+app.patch('/api/quotations/:id', authRequired, (req, res) => {
+  const idx = db().quotations.findIndex((q) => q.id === req.params.id);
+  if (idx < 0) return res.status(404).json({ ok: false, error: 'Not found' });
+  db().quotations[idx] = { ...db().quotations[idx], ...req.body };
+  write();
+  res.json({ ok: true, data: db().quotations[idx] });
+});
+
+app.delete('/api/quotations/:id', authRequired, (req, res) => {
+  const idx = db().quotations.findIndex((q) => q.id === req.params.id);
+  if (idx < 0) return res.status(404).json({ ok: false, error: 'Not found' });
+  db().quotations.splice(idx, 1);
+  write();
+  res.json({ ok: true });
+});
+
+// -------- Dashboard stats --------
+app.get('/api/stats', authRequired, (_req, res) => {
+  const d = db();
+  res.json({
+    ok: true,
+    data: {
+      totalRequests: d.requests.length,
+      newRequests: d.requests.filter((r) => r.status === 'new').length,
+      totalContacts: d.contacts.length,
+      unreadContacts: d.contacts.filter((c) => c.read === false).length,
+      totalCustomers: d.customers.length,
+      totalQuotations: d.quotations.length,
+    },
+  });
+});
+
+// -------- Health --------
+app.get('/api/health', (_req, res) => {
+  res.json({ ok: true, uptime: process.uptime() });
+});
+
+app.listen(PORT, () => {
+  console.log(`[api] Listening on http://localhost:${PORT}`);
+});
