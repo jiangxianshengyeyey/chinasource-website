@@ -1,0 +1,13 @@
+services:
+  - name: chinasource-api
+    type: web
+    env: node
+    plan: free
+    rootDir: .
+    buildCommand: ""
+    startCommand: "npm start"
+    envVars:
+      - key: JWT_SECRET
+        value: chinasource-prod-change-me-later
+      - key: NODE_ENV
+        value: production
